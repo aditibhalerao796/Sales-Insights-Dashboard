@@ -29,3 +29,20 @@ Key Skills
 Project Outcome
 
 Developed a Sales Insights Dashboard to help understand business performance and support data-driven decisions.
+
+## Dashboard Screenshots
+
+### Dashboard View 1
+![Dashboard SS1](Dashboard_SS1.png)
+
+### Dashboard View 2
+![Dashboard SS2](Dashboard_SS2.png)
+
+### Dashboard View 3
+![Dashboard SS3](Dashboard_SS3.png)
+
+### Dashboard View 4
+![Dashboard SS4](Dashboard_SS4.png)
+
+### Dashboard View 5
+![Dashboard SS5](Dashboard_SS5.png)
